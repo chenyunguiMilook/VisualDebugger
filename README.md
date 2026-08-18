@@ -1,3 +1,5 @@
+
+
 # VisualDebugger
 
 [中文文档](./readme-cn.md)
@@ -20,7 +22,7 @@ The most elegant and easiest way to visualize your data in source files. VisualD
 
 ## Requirements
 
-- iOS 17.0+ | macOS 15+
+- iOS 17.0+ | macOS 15+ | Mac Catalyst 17+
 - Swift 6.0+
 - Xcode 16+
 
